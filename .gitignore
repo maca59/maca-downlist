@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+*.zip
+*.code-workspace
+publish-assets-log.txt
+migrate-cursor-chats.ps1
+fix-cursor-chat-encoding.ps1
+verify-cursor-workspace.ps1
+setup-maca-downlist-repo.ps1
+/docs/
+/tools/
+license-server/

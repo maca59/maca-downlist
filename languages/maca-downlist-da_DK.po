@@ -1,0 +1,829 @@
+# Danish translation for maca DownList
+msgid ""
+msgstr ""
+"Project-Id-Version: maca DownList 1.6.4\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: maca DownList build-pos.ps1\n"
+msgid "Files"
+msgstr "Filer"
+
+msgid "File"
+msgstr "Fil"
+
+msgid "All Files"
+msgstr "Alle filer"
+
+msgid "Add New"
+msgstr "Tilføj ny"
+
+msgid "Add New File"
+msgstr "Tilføj ny fil"
+
+msgid "Edit File"
+msgstr "Rediger fil"
+
+msgid "New File"
+msgstr "Ny fil"
+
+msgid "View File"
+msgstr "Vis fil"
+
+msgid "Search Files"
+msgstr "Søg filer"
+
+msgid "No files found."
+msgstr "Ingen filer fundet."
+
+msgid "No files found in Trash."
+msgstr "Ingen filer i papirkurven."
+
+msgid "Lists"
+msgstr "Lister"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Search Lists"
+msgstr "Søg lister"
+
+msgid "All Lists"
+msgstr "Alle lister"
+
+msgid "Edit List"
+msgstr "Rediger liste"
+
+msgid "Update List"
+msgstr "Opdater liste"
+
+msgid "Add New List"
+msgstr "Tilføj ny liste"
+
+msgid "New List Name"
+msgstr "Nyt listnavn"
+
+msgid "maca DownList"
+msgstr "maca DownList"
+
+msgid "File Details"
+msgstr "Fildetaljer"
+
+msgid "Thumbnail image"
+msgstr "Miniaturebillede"
+
+msgid "Select thumbnail image"
+msgstr "Vælg miniaturebillede"
+
+msgid "Select thumbnail"
+msgstr "Vælg miniature"
+
+msgid "Download file"
+msgstr "Downloadfil"
+
+msgid "Select download file"
+msgstr "Vælg downloadfil"
+
+msgid "Select file"
+msgstr "Vælg fil"
+
+msgid "Use this image"
+msgstr "Brug dette billede"
+
+msgid "Use this file"
+msgstr "Brug denne fil"
+
+msgid "Remove"
+msgstr "Fjern"
+
+msgid "More information URL (optional)"
+msgstr "URL til mere information (valgfrit)"
+
+msgid "If set"
+msgstr "Om angiven visas en anden knapp på filkortet."
+
+msgid "Sort order"
+msgstr "Sorteringsrækkefølge"
+
+msgid "Lower numbers appear first within a list."
+msgstr "Lavere tal vises først på listen."
+
+msgid "User Guide"
+msgstr "Brugervejledning"
+
+msgid "Guide language:"
+msgstr "Guide-sprog:"
+
+msgid "Guide file not found."
+msgstr "Guidefilen blev ikke fundet."
+
+msgid "Powered by %1$s version %2$s by %3$s"
+msgstr "Drevet af %1$s version %2$s af %3$s"
+
+msgid "Guide"
+msgstr "Guide"
+
+msgid "Settings"
+msgstr "Indstillinger"
+
+msgid "maca DownList Settings"
+msgstr "maca DownList-indstillinger"
+
+msgid "Settings saved."
+msgstr "Indstillinger gemt."
+
+msgid "Default layout"
+msgstr "Standardlayout"
+
+msgid "Grid"
+msgstr "Gitter"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Used when layout is not specified in the shortcode or block."
+msgstr "Bruges når layout ikke angives i shortcode eller blok."
+
+msgid "Thumbnail"
+msgstr "Miniature"
+
+msgid "Download"
+msgstr "Download"
+
+msgid "Downloads"
+msgstr "Downloads"
+
+msgid "Info link"
+msgstr "Infolink"
+
+msgid "View file"
+msgstr "Vis fil"
+
+msgid "View"
+msgstr "Vis"
+
+msgid "For PDF files, visitors can open the file in the browser (View) or save it (Download)."
+msgstr "For PDF-filer kan besøgende åbne filen i browseren (Vis) eller gemme den (Download)."
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Show on site:"
+msgstr "Vis på webstedet:"
+
+msgid "Display heading"
+msgstr "Visningsoverskrift"
+
+msgid "Optional title shown above the file list on the site. Leave empty to use the list name."
+msgstr "Valgfri titel over fillisten. Tom = listnavn."
+
+msgid "Intro text"
+msgstr "Introtekst"
+
+msgid "Optional short text below the heading."
+msgstr "Valgfri kort tekst under overskriften."
+
+msgid "More information"
+msgstr "Mere information"
+
+msgid "No files available in this list."
+msgstr "Ingen filer i denne liste."
+
+msgid "No files available in any list."
+msgstr "Ingen filer i nogen liste."
+
+msgid "maca DownList List"
+msgstr "maca DownList-liste"
+
+msgid "Display a downloadable file list from maca DownList."
+msgstr "Vis en downloadbar filliste fra maca DownList."
+
+msgid "List settings"
+msgstr "Listeindstillinger"
+
+msgid "All lists (grouped)"
+msgstr "Alle lister (grupperet)"
+
+msgid "Show list heading"
+msgstr "Vis listeoverskrift"
+
+msgid "Quick start"
+msgstr "Hurtig start"
+
+msgid "List headings"
+msgstr "Listeoverskrifter"
+
+msgid "Block editor"
+msgstr "Blokeditor"
+
+msgid "Languages"
+msgstr "Sprog"
+
+msgid "maca DownList ships in English. Swedish (sv_SE) is included. WordPress uses your site language automatically when a translation is available."
+msgstr "maca DownList findes på engelsk plus svensk, dansk, norsk, finsk, tysk, fransk og spansk. WordPress bruger dit webstedssprog automatisk."
+
+msgid "Publishing to WordPress.org"
+msgstr "Publicering på WordPress.org"
+
+msgid "Premium updates (optional)"
+msgstr "Premium-opdateringer (valgfrit)"
+
+msgid "Download statistics"
+msgstr "Downloadstatistik"
+
+msgid "Total downloads via maca DownList: %s"
+msgstr "Samlede downloads via maca DownList: %s"
+
+msgid "Invalid download link."
+msgstr "Ugyldigt downloadlink."
+
+msgid "File not found."
+msgstr "Filen blev ikke fundet."
+
+msgid "Premium downloadable file lists for WordPress."
+msgstr "Premium download-lister til WordPress."
+
+msgid "maca DownList — User Guide"
+msgstr "maca DownList — brugervejledning"
+
+msgid "Go to maca DownList → Lists and create one or more lists (e.g. \"\"Brochures\"\""
+msgstr "Gå till maca DownList → Lists och skapa en eller flera listor."
+
+msgid "Go to maca DownList → Add New and create a file entry with title"
+msgstr "and download file."
+
+msgid "Assign each file to at least one list using the Lists box on the edit screen."
+msgstr "Tilknyt hver fil til mindst én liste under Lists."
+
+msgid "Publish the file and place the shortcode or block on any page."
+msgstr "Publicer filen og placér shortcode eller blok på en side."
+
+msgid "Under maca DownList → Lists"
+msgstr "Under maca DownList → Lists, edit a list to set an optional Display heading and Intro text shown above the files on the site. If the heading is empty, the list name is used."
+
+msgid "Without list: every list is shown with its name (or Display heading) as a section title and its files below."
+msgstr "Uden list: hver liste vises med navn/overskrift og filer under."
+
+msgid "Optional. List slug"
+msgstr "Optional. List slug, term ID, or omit / use \"all\" for every list grouped with headings."
+
+msgid "grid (default) or list."
+msgstr "grid (standard) eller list."
+
+msgid "Maximum number of files (-1 = all)."
+msgstr "Maks. antal filer (-1 = alle)."
+
+msgid "yes (default) or no — show list heading from admin."
+msgstr "yes (standard) eller no — vis listeoverskrift."
+
+msgid "Search for \"\"maca DownList List\"\" in the block inserter"
+msgstr "Search for \"maca DownList List\" in the block inserter, choose a list, and pick grid or list layout."
+
+msgid "Twenty Twenty-Four: use a Shortcode block (or Group → Full width) for [maca_downlist]. The plugin adds alignfull automatically; for best results set the block alignment to Full width."
+msgstr "Twenty Twenty-Four: brug Shortcode-blok (eller Group → Fuld bredde) til [maca_downlist]. Sæt blokjustering til Fuld bredde."
+
+msgid "See docs/WORDPRESS-ORG.md in the plugin folder for step-by-step submission and SVN update instructions."
+msgstr "Se docs/WORDPRESS-ORG.md i plugin-mappen for publicering."
+
+msgid "For self-hosted premium distribution"
+msgstr "use the MACA_DOWNLIST_update_remote filter in your theme or a small companion plugin to supply version and download URL."
+
+msgid "The file must be Published (not Draft)."
+msgstr "Filen skal være publiceret (ikke kladde)."
+
+msgid "Assign the file to a List on the edit screen."
+msgstr "Tilknyt filen til en liste ved redigering."
+
+msgid "Select a download file under File Details."
+msgstr "Vælg downloadfil under File Details."
+
+msgid "Use [maca_downlist] without a list slug to show every list with its heading"
+msgstr "Använd [maca_downlist] utan slug för alla listor"
+
+msgid "Shortcode list slug is correct: \"\"%s\"\"."
+msgstr "Shortcodens liste-slug er korrekt: \"\"%s\"\"."
+
+msgid "No list found with slug \"\"%s\"\" — check maca DownList → Lists."
+msgstr "Ingen liste med slug \"\"%s\"\" — tjek maca DownList → Lists."
+
+msgid "Use: [maca_downlist list=\"\"%s\"\"]"
+msgstr "Brug: [maca_downlist list=\"\"%s\"\"]"
+
+msgid "Use [maca_downlist] to show all lists"
+msgstr "Använd [maca_downlist] för alla listor eller [maca_downlist list=\"\"downloads\"\"] för en."
+
+msgid "Use the post title as the file headline and the editor for the descriptive text shown on the front end."
+msgstr "Brug titlen som overskrift og editoren som beskrivelse på webstedet."
+
+msgid "Set your site language under Settings → General. If your language is not listed"
+msgstr "English is used."
+
+msgid "Version number"
+msgstr "Versionsnummer"
+
+msgid "e.g. 1.0 or 2.1"
+msgstr "f.eks. 1.0 eller 2.1"
+
+msgid "Optional. Shown on the site next to the file title (e.g. after you upload a new file)."
+msgstr "Valgfrit. Vises på webstedet ved siden af titlen."
+
+msgid "Replace file"
+msgstr "Erstat fil"
+
+msgid "Preview current file"
+msgstr "Forhåndsvis nuværende fil"
+
+msgid "To publish an updated file: keep this post"
+msgstr "To publish an updated file: keep this post, set a new version number above, then click Replace file. The same page/shortcode will show the new file."
+
+msgid "Previous files on this post"
+msgstr "Tidligere filer på dette indlæg"
+
+msgid "Replaced"
+msgstr "Ersattet"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Filename"
+msgstr "Filnavn"
+
+msgid "Auto thumbnail"
+msgstr "Automatisk miniature"
+
+msgid "Create thumbnail automatically from image or video download files"
+msgstr "Opret miniature automatisk fra billed- eller videofiler"
+
+msgid "Images use the file itself. Videos use a poster image from WordPress or FFmpeg (if available on the server)."
+msgstr "Billeder bruger filen selv. Videoer bruger poster fra WordPress eller FFmpeg (hvis tilgængelig)."
+
+msgid "A thumbnail is created automatically when you choose an image or video file (if empty or previously auto-generated)."
+msgstr "Miniature oprettes automatisk når du vælger en billed- eller videofil."
+
+msgid "Thumbnail will be generated automatically when you save."
+msgstr "Miniature genereres automatisk når du gemmer."
+
+msgid "Thumbnail updated from file."
+msgstr "Miniature opdateret fra fil."
+
+msgid "File comments"
+msgstr "Filkommentarer"
+
+msgid "Allow visitors to comment on files"
+msgstr "Tillad besøgende at kommentere filer"
+
+msgid "Comments follow your WordPress discussion settings (moderation"
+msgstr "etc.). Configure discussion under %s."
+
+msgid "Settings → Discussion"
+msgstr "Indstillinger → Diskussion"
+
+msgid "reCAPTCHA site key"
+msgstr "reCAPTCHA webstedsnøgle"
+
+msgid "reCAPTCHA secret key"
+msgstr "reCAPTCHA hemmelig nøgle"
+
+msgid "Google reCAPTCHA v2 (“I’m not a robot”). Create keys at %s."
+msgstr "Google reCAPTCHA v2. Opret nøgler på %s."
+
+msgid "Required for the comment form. Comments are hidden until both keys are saved."
+msgstr "Påkrævet til kommentarformularen. Kommentarer skjules indtil begge nøgler er gemt."
+
+msgid "Allow visitor comments"
+msgstr "Tillad besøgskommentarer"
+
+msgid "Shows a comment form on the file card. CAPTCHA is required (configure under maca DownList → Settings)."
+msgstr "Viser kommentarformular på filkortet. CAPTCHA påkrævet (konfigurer under maca DownList → Indstillinger)."
+
+msgid "Leave a comment"
+msgstr "Skriv en kommentar"
+
+msgid "Post comment"
+msgstr "Send kommentar"
+
+msgid "Your comment…"
+msgstr "Din kommentar…"
+
+msgid "Please complete the CAPTCHA before submitting."
+msgstr "Udfyld CAPTCHA før du sender."
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "CAPTCHA-bekræftelse mislykkedes. Prøv igen."
+
+msgid "Comments are not allowed on this file."
+msgstr "Kommentarer er ikke tilladt på denne fil."
+
+msgid "Thank you! Your comment has been posted."
+msgstr "Tak! Din kommentar er offentliggjort."
+
+msgid "Thank you! Your comment is awaiting moderation."
+msgstr "Tak! Din kommentar afventer godkendelse."
+
+msgid "Comments"
+msgstr "Kommentarer"
+
+msgid "%d comment"
+msgstr "%d kommentar"
+
+msgid "%d comments"
+msgstr "%d kommentarer"
+
+msgid "File comments are enabled but reCAPTCHA keys are missing. Add them under maca DownList → Settings."
+msgstr "Filkommentarer er aktiveret men reCAPTCHA-nøgler mangler. Tilføj under maca DownList → Indstillinger."
+
+msgid "Comments are enabled but reCAPTCHA is not configured. Add Site key and Secret key under maca DownList → Settings."
+msgstr "Kommentarer er aktiveret men reCAPTCHA mangler. Tilføj nøgler under maca DownList → Indstillinger."
+
+msgid "CAPTCHA provider"
+msgstr "CAPTCHA-udbyder"
+
+msgid "Google reCAPTCHA v2"
+msgstr "Google reCAPTCHA v2"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Used on file comment forms to reduce spam."
+msgstr "Bruges i kommentarformular for at reducere spam."
+
+msgid "Turnstile site key"
+msgstr "Turnstile webstedsnøgle"
+
+msgid "Turnstile secret key"
+msgstr "Turnstile hemmelig nøgle"
+
+msgid "Cloudflare Turnstile. Create keys in the Cloudflare dashboard under %s."
+msgstr "Cloudflare Turnstile. Opret nøgler i Cloudflare under %s."
+
+msgid "The comment form is hidden until the site and secret keys are saved for the selected CAPTCHA provider."
+msgstr "Kommentarformularen skjules indtil websteds- og hemmelig nøgle er gemt for valgt CAPTCHA."
+
+msgid "File comments are enabled but CAPTCHA is not configured. Choose a provider and add keys under maca DownList → Settings."
+msgstr "Filkommentarer er aktiveret men CAPTCHA mangler. Vælg udbyder og tilføj nøgler under maca DownList → Indstillinger."
+
+msgid "Comments are enabled but CAPTCHA is not configured. Choose a provider and add keys under maca DownList → Settings."
+msgstr "Kommentarer er aktiveret men CAPTCHA mangler. Vælg udbyder og tilføj nøgler under maca DownList → Indstillinger."
+
+msgid "Shows a comment form on the file card. reCAPTCHA or Turnstile is required (configure under maca DownList → Settings)."
+msgstr "Viser kommentarformular på filkortet. reCAPTCHA eller Turnstile påkrævet (maca DownList → Indstillinger)."
+
+msgid "Comment"
+msgstr "Kommenter"
+
+msgid "Comment (%d)"
+msgstr "Kommenter (%d)"
+
+msgid "Comments (%d)"
+msgstr "Kommentarer (%d)"
+
+msgid "Close"
+msgstr "Luk"
+
+msgid "Close comments"
+msgstr "Luk kommentarer"
+
+msgid "Link appearance"
+msgstr "Linkudseende"
+
+msgid "Custom"
+msgstr "Tilpasset"
+
+msgid "Theme default"
+msgstr "Temastandard"
+
+msgid "Applies to download, more information, comments, and footer links on the site."
+msgstr "Gælder download, mere information, kommentarer og sidefodslinks."
+
+msgid "Link color"
+msgstr "Linkfarve"
+
+msgid "Hover color"
+msgstr "Hoverfarve"
+
+msgid "Font"
+msgstr "Skrifttype"
+
+msgid "CSS font-family, e.g. inherit, Georgia, \"Open Sans\", sans-serif. Leave empty for plugin default."
+msgstr "CSS font-family f.eks. inherit eller Georgia. Tom = standard."
+
+msgid "Font size"
+msgstr "Skriftstørrelse"
+
+msgid "Use px, rem, em, or %. Leave empty for plugin default."
+msgstr "Brug px, rem, em eller %. Tom = standard."
+
+msgid "inherit"
+msgstr "inherit"
+
+msgid "Hex"
+msgstr "Hex"
+
+msgid "Pick link color"
+msgstr "Vælg linkfarve"
+
+msgid "Pick hover color"
+msgstr "Vælg hoverfarve"
+
+msgid "Underline"
+msgstr "Understregning"
+
+msgid "No underline"
+msgstr "Ingen understregning"
+
+msgid "Underline on hover"
+msgstr "Understregning ved hover"
+
+msgid "Always underlined"
+msgstr "Altid understreget"
+
+msgid "Keeps underlines visible when a custom hover color is set."
+msgstr "Bevarer understregning når en tilpasset hoverfarve bruges."
+
+msgid "Read comments"
+msgstr "Læs kommentarer"
+
+msgid "Read comments (%d)"
+msgstr "Læs kommentarer (%d)"
+
+msgid "No comments yet."
+msgstr "Ingen kommentarer endnu."
+
+msgid "File comments are enabled but reCAPTCHA keys are missing. Add them under maca DownList → Settings."
+msgstr "Filkommentarer er aktiveret men reCAPTCHA-nøgler mangler. Tilføj under maca DownList → Indstillinger."
+
+msgid "Required for the comment form. Comments are hidden until both keys are saved."
+msgstr "Påkrævet til kommentarformularen. Kommentarer skjules indtil begge nøgler er gemt."
+
+msgid "Drag and drop a file here, or use the button below."
+msgstr "Træk og slip en fil her, eller brug knappen nedenfor."
+
+msgid "Drag and drop an image here, or use the button below."
+msgstr "Træk og slip et billede her, eller brug knappen nedenfor."
+
+msgid "Uploading…"
+msgstr "Uploader…"
+
+msgid "Upload failed. Please try again or use the select button."
+msgstr "Upload mislykkedes. Prøv igen eller brug vælg-knappen."
+
+msgid "Please drop an image file for the thumbnail."
+msgstr "Slip en billedfil til miniaturen."
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "Word document"
+msgstr "Word-dokument"
+
+msgid "Rich text document"
+msgstr "Rich text-dokument"
+
+msgid "Excel spreadsheet"
+msgstr "Excel-regneark"
+
+msgid "Spreadsheet"
+msgstr "Regneark"
+
+msgid "CSV file"
+msgstr "CSV-fil"
+
+msgid "PowerPoint presentation"
+msgstr "PowerPoint-præsentation"
+
+msgid "Presentation"
+msgstr "Præsentation"
+
+msgid "ZIP archive"
+msgstr "ZIP-arkiv"
+
+msgid "RAR archive"
+msgstr "RAR-arkiv"
+
+msgid "7z archive"
+msgstr "7z-arkiv"
+
+msgid "Archive"
+msgstr "Arkiv"
+
+msgid "Audio file"
+msgstr "Lydfil"
+
+msgid "Video file"
+msgstr "Videofil"
+
+msgid "Image"
+msgstr "Billede"
+
+msgid "Text file"
+msgstr "Tekstfil"
+
+msgid "%s file"
+msgstr "%s-fil"
+
+msgid "Maximum upload size"
+msgstr "Maksimal uploadstørrelse"
+
+msgid "MB"
+msgstr "MB"
+
+msgid "Leave at 0 to use the WordPress limit (%1$s). PHP allows up to %2$s per request. When set, maca DownList file uploads may use this higher limit on the file edit screen (server PHP settings must still allow the size)."
+msgstr "Sæt til 0 for at bruge WordPress-grænsen (%1$s). PHP tillader op til %2$s pr. anmodning. Når sat, kan maca DownList tillade større filer på filredigeringsskærmen (serverens PHP skal stadig tillade størrelsen)."
+
+msgid "This file exceeds the maximum upload size of %s for maca DownList."
+msgstr "Filen overskrider den maksimale uploadstørrelse på %s for maca DownList."
+
+msgid "This file exceeds the maximum upload size of %s."
+msgstr "Filen overskrider den maksimale uploadstørrelse på %s."
+
+msgid "Maximum upload size for this file: %s"
+msgstr "Maksimal uploadstørrelse for denne fil: %s"
+
+msgid "Access restrictions"
+msgstr "Adgangsbegrænsninger"
+
+msgid "Block file downloads by IP or region"
+msgstr "Bloker filhentninger via IP eller region"
+
+msgid "Site administrators are never blocked. Applies to download links and, optionally, file lists on the front end."
+msgstr "Webstedsadministratorer blokeres aldrig. Gælder downloadlinks og evt. fillister på forsiden."
+
+msgid "Blocked IP addresses"
+msgstr "Blokerede IP-adresser"
+
+msgid "One entry per line: single IP, IPv4 CIDR (e.g. 10.0.0.0/8), or wildcard (e.g. 203.0.113.*). Lines starting with # are ignored."
+msgstr "Én post pr. linje: enkelt IP, IPv4 CIDR eller jokertegn. Linjer der starter med # ignoreres."
+
+msgid "Blocked countries / regions"
+msgstr "Blokerede lande/regioner"
+
+msgid "One ISO country code per line (e.g. SE, US, CN). Use EU to block all EU member states. Country is detected from Cloudflare (CF-IPCountry), common server GeoIP headers, or the MACA_DOWNLIST_visitor_country_code filter."
+msgstr "Én landekode pr. linje (f.eks. SE, US). EU blokerer alle EU-lande. Land detekteres via Cloudflare, GeoIP eller filter."
+
+msgid "Hide file lists on the site for blocked visitors"
+msgstr "Skjul fillister på webstedet for blokerede besøgende"
+
+msgid "When unchecked, lists remain visible but download and comment actions are still blocked."
+msgstr "Hvis ikke markeret, vises lister men download og kommentarer blokeres stadig."
+
+msgid "Access denied"
+msgstr "Adgang nægtet"
+
+msgid "Access to this file is not allowed from your location."
+msgstr "Adgang til filen er ikke tilladt fra din placering."
+
+msgid "File downloads are not available from your location."
+msgstr "Filhentninger er ikke tilgængelige fra din placering."
+
+msgid "Comments are not allowed from your location."
+msgstr "Kommentarer er ikke tilladt fra din placering."
+
+msgid "Download log"
+msgstr "Downloadlogg"
+
+msgid "Each row is recorded when a visitor opens or downloads a file via maca DownList tracked links. Guests are shown by IP; logged-in WordPress users show their display name."
+msgstr "Hver række logges når en besøgende åbner eller henter via maca DownList-sporede links. Gæster vises med IP; indloggede brugere med visningsnavn."
+
+msgid "No downloads have been logged yet."
+msgstr "Ingen downloads er logget endnu."
+
+msgid "Filter by file"
+msgstr "Filtrer efter fil"
+
+msgid "All files"
+msgstr "Alle filer"
+
+msgid "Visitor"
+msgstr "Besøgende"
+
+msgid "IP address"
+msgstr "IP-adresse"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Action"
+msgstr "Handling"
+
+msgid "Open"
+msgstr "Åbn"
+
+msgid "Logged-in user"
+msgstr "Indlogget bruger"
+
+msgid "Guest"
+msgstr "Gæst"
+
+msgid "View download log for this file"
+msgstr "Vis downloadlog for denne fil"
+
+msgid "Protected file storage"
+msgstr "Beskyttet fillagring"
+
+msgid "Store download files outside the Media Library with randomized paths"
+msgstr "Gem downloadfiler uden for mediebiblioteket med tilfældige stier"
+
+msgid "Files are saved under wp-content/uploads/maca-downlist/ in a random subfolder with a random filename. Direct URLs are blocked (.htaccess on Apache). Visitors only receive files through maca DownList download links. Thumbnails still use the Media Library."
+msgstr "Filer gemmes under wp-content/uploads/maca-downlist/ i en tilfældig undermappe med tilfældigt filnavn. Direkte URL'er blokeres (.htaccess på Apache). Besøgende får kun filer via maca DownList-downloadlinks. Miniaturer bruger mediebiblioteket."
+
+msgid "When you save a file, attachments chosen from the Media Library are moved into protected storage automatically."
+msgstr "Når du gemmer, flyttes filer valgt fra mediebiblioteket automatisk til beskyttet lagring."
+
+msgid "Direct access to this file is not allowed."
+msgstr "Direkte adgang til filen er ikke tilladt."
+
+msgid "Access denied."
+msgstr "Adgang nægtet."
+
+msgid "You do not have permission to upload files."
+msgstr "Du har ikke tilladelse til at uploade filer."
+
+msgid "No file received."
+msgstr "Ingen fil modtaget."
+
+msgid "Upload security check failed. Reload the page and try again."
+msgstr "Sikkerhedstjekket mislykkedes. Genindlæs siden og prøv igen."
+
+msgid "Generating thumbnail from video…"
+msgstr "Opretter miniature fra video…"
+
+msgid "No poster image received."
+msgstr "Intet miniaturebillede modtaget."
+
+msgid "Could not save the video thumbnail."
+msgstr "Kunne ikke gemme videominiaturen."
+
+msgid "Invalid video attachment."
+msgstr "Ugyldigt videovedhæftning."
+
+msgid "Video player"
+msgstr "Videospiller"
+
+msgid "Show a Watch button for video files on the site"
+msgstr "Vis knappen Se for videofiler på webstedet"
+
+msgid "Visitors click Watch to stream the video in the file list. Download still works via the Download button. Protected files are streamed securely through maca DownList."
+msgstr "Besøgende klikker Se for at streame videoen i fillisten. Download virker via Download-knappen. Beskyttede filer streames sikkert via maca DownList."
+
+msgid "Watch"
+msgstr "Se"
+
+msgid "Your browser does not support embedded video. Use the Download button instead."
+msgstr "Din browser understøtter ikke indlejret video. Brug Download-knappen i stedet."
+
+msgid "Preview file"
+msgstr "Forhåndsvis fil"
+
+msgid "Name"
+msgstr "Navn"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Description"
+msgstr "Beskrivelse"
+
+msgid "List created."
+msgstr "Liste oprettet."
+
+msgid "No lists yet."
+msgstr "Ingen lister endnu."
+
+msgid "The name is how it appears on your site."
+msgstr "Navnet er det som vises på webstedet."
+
+msgid "Optional. URL-friendly version of the name."
+msgstr "Valgfrit. URL-venlig version af navnet."
+
+msgid "Shortcode for this list"
+msgstr "Shortcode for denne liste"
+
+msgid "Paste the shortcode into a Shortcode block or classic editor (not a plain paragraph). Use straight quotes \" like in the copy field below."
+msgstr "Indsæt shortcoden i et Shortcode-blok eller klassisk editor (ikke et almindeligt afsnit). Brug lige anførselstegn ” som i kopifeltet nedenfor."
+
+msgid "maca DownList shortcodes are not registered. Update the plugin to the latest version (includes/class-maca-downlist-shortcode.php)."
+msgstr "maca DownList-shortcodes er ikke registreret. Opdater til den nyeste version."
+
+msgid "Please enter a list name."
+msgstr "Angiv et listenavn."
+
+msgid "maca DownList List taxonomy is not registered. Try deactivating and reactivating maca DownList."
+msgstr "maca DownList-listtaksonomien er ikke registreret. Prøv at deaktivere og aktivere igen."
+
+msgid "Continue to lists"
+msgstr "Fortsæt til lister"
+
+msgid "Back to lists"
+msgstr "Tilbage til lister"
+
+msgid "Front-end credit"
+msgstr "Front-end-kredit"
+
+msgid "Show \"Powered by maca DownList\" on front-end lists (opt-in)"
+msgstr "Vis ”Powered by maca DownList” på fillister på webstedet (valgfrit)"
+
